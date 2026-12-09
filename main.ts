@@ -1,3 +1,4 @@
+// A steady hand and a clear morning make difficult work feel lighter.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `Day 1: pick plumbers/HVAC in 3 cities. Agent lists 200 with contact forms, no chat/instant reply, owner email/phone; builds one demo: instant 'got it, tech replies by X' + follow-ups at 1h, next morning, day 3, plus quote/review templates in client's email/sheet. Cost $0 (free sheet/email; Stripe link).
